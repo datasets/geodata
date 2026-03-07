@@ -1,0 +1,143 @@
+{
+  "name": "geodata",
+  "title": "Public Geospatial Datasets",
+  "description": "Public geospatial datasets in GeoJSON, TopoJSON, and SpatiaLite formats.",
+  "profile": "data-package",
+  "licenses": [
+    {
+      "name": "ODC-PDDL-1.0",
+      "path": "http://opendatacommons.org/licenses/pddl/",
+      "title": "Open Data Commons Public Domain Dedication and License v1.0"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Various public agencies",
+      "path": "https://datahub.io/core/geodata",
+      "title": "Geodata project sources"
+    }
+  ],
+  "resources": [
+    {
+      "name": "annapolis-bldg-2011",
+      "path": "geojson/annapolis/annapolis_bldg_2011.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "annapolis-roads",
+      "path": "geojson/annapolis/annapolis_roads.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "border-crossings",
+      "path": "geojson/border_crossings.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "cd113",
+      "path": "geojson/cd113.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "asr",
+      "path": "geojson/fcc/asr.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "cellular",
+      "path": "geojson/fcc/cellular.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "leonardtown-bldgs",
+      "path": "geojson/leonardtown_bldgs.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "leonardtown-boundary-2009",
+      "path": "geojson/leonardtown_boundary_2009.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "milbase",
+      "path": "geojson/milbase.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "stmarys-schools",
+      "path": "geojson/stmarys/stmarys_schools.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "stmarys-streams",
+      "path": "geojson/stmarys/stmarys_streams.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "stmarys-tidal-wetlands",
+      "path": "geojson/stmarys/stmarys_tidal_wetlands.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "zoning",
+      "path": "geojson/stmarys/zoning.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "us-states",
+      "path": "geojson/us_states.geojson",
+      "format": "geojson",
+      "mediatype": "application/geo+json"
+    },
+    {
+      "name": "topojson-cd113",
+      "path": "topojson/cd113.topojson",
+      "format": "topojson",
+      "mediatype": "application/topo+json"
+    },
+    {
+      "name": "stmarys-stmarys-tidal-wetlands",
+      "path": "topojson/stmarys/stmarys_tidal_wetlands.topojson",
+      "format": "topojson",
+      "mediatype": "application/topo+json"
+    },
+    {
+      "name": "topojson-us-states",
+      "path": "topojson/us_states.topojson",
+      "format": "topojson",
+      "mediatype": "application/topo+json"
+    },
+    {
+      "name": "spatialite-border-crossings",
+      "path": "spatialite/border_crossings.sqlite",
+      "format": "sqlite",
+      "mediatype": "application/vnd.sqlite3"
+    },
+    {
+      "name": "spatialite-cd113",
+      "path": "spatialite/cd113.sqlite",
+      "format": "sqlite",
+      "mediatype": "application/vnd.sqlite3"
+    },
+    {
+      "name": "spatialite-milbase",
+      "path": "spatialite/milbase.sqlite",
+      "format": "sqlite",
+      "mediatype": "application/vnd.sqlite3"
+    }
+  ],
+  "version": "0.1.0"
+}
