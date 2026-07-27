@@ -139,5 +139,8 @@
       "mediatype": "application/vnd.sqlite3"
     }
   ],
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "has_solutions": [
+    "global-country-region-reference-data"
+  ]
 }
