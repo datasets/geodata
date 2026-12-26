@@ -13,13 +13,18 @@
   "sources": [
     {
       "name": "US Census Bureau",
-      "title": "US Census Bureau, cartographic boundary files (states, congressional districts)",
-      "path": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html"
+      "title": "US Census Bureau, TIGER/Line files (congressional districts)",
+      "path": "https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html"
     },
     {
       "name": "US Bureau of Transportation Statistics",
-      "title": "US Bureau of Transportation Statistics (border crossings, military bases)",
+      "title": "US Bureau of Transportation Statistics (states, border crossings, military bases)",
       "path": "https://geodata.bts.gov/"
+    },
+    {
+      "name": "Federal Communications Commission",
+      "title": "Federal Communications Commission (radio masts, mobile phone sites)",
+      "path": "https://www.fcc.gov/"
     }
   ],
   "resources": [
@@ -152,7 +157,7 @@
     {
       "name": "map",
       "title": "One of the files here: the 171 US land border crossings",
-      "description": "US ports of entry on the Canadian and Mexican borders, from the Bureau of Transportation Statistics (2010).",
+      "description": "Crossings at 113 ports of entry on the Canadian and Mexican borders, from the Bureau of Transportation Statistics, with 2010 traffic figures for most of them. Point at one to see its name. The grey state outlines are from geo-boundaries-us-110m.",
       "resources": [
         "border-crossings"
       ],
@@ -166,6 +171,20 @@
         "layer": [
           {
             "data": {
+              "url": "https://raw.githubusercontent.com/datasets/geo-boundaries-us-110m/main/json/ne_110m_admin_1_states_provinces_shp_scale_rank.geojson",
+              "format": {
+                "type": "json",
+                "property": "features"
+              }
+            },
+            "mark": {
+              "type": "geoshape",
+              "fill": "#eef0f3",
+              "stroke": "#c9ced6"
+            }
+          },
+          {
+            "data": {
               "url": "https://raw.githubusercontent.com/datasets/geodata/main/geojson/border_crossings.geojson",
               "format": {
                 "type": "json",
@@ -174,8 +193,8 @@
             },
             "mark": {
               "type": "geoshape",
-              "fill": "#c9ced6",
-              "stroke": "#111827",
+              "fill": "#111827",
+              "stroke": "#ffffff",
               "strokeWidth": 0.5
             },
             "encoding": {
