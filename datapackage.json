@@ -1,7 +1,7 @@
 {
   "name": "geodata",
   "title": "Public Geospatial Datasets",
-  "description": "Public geospatial datasets in GeoJSON, TopoJSON, and SpatiaLite formats.",
+  "description": "About 20 US map files from around 2009 to 2013: state outlines, the congressional districts of the 113th Congress (2013 to 2015), military bases, land border crossings, radio masts, and local maps of Annapolis and St. Mary's County in Maryland. Kept as they were and no longer updated.",
   "profile": "data-package",
   "licenses": [
     {
@@ -12,9 +12,14 @@
   ],
   "sources": [
     {
-      "name": "Various public agencies",
-      "path": "https://datahub.io/core/geodata",
-      "title": "Geodata project sources"
+      "name": "US Census Bureau",
+      "title": "US Census Bureau, cartographic boundary files (states, congressional districts)",
+      "path": "https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html"
+    },
+    {
+      "name": "US Bureau of Transportation Statistics",
+      "title": "US Bureau of Transportation Statistics (border crossings, military bases)",
+      "path": "https://geodata.bts.gov/"
     }
   ],
   "resources": [
@@ -142,5 +147,54 @@
   "version": "0.1.0",
   "has_solutions": [
     "global-country-region-reference-data"
+  ],
+  "views": [
+    {
+      "name": "map",
+      "title": "One of the files here: the 171 US land border crossings",
+      "description": "US ports of entry on the Canadian and Mexican borders, from the Bureau of Transportation Statistics (2010).",
+      "resources": [
+        "border-crossings"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 460,
+        "projection": {
+          "type": "albersUsa"
+        },
+        "layer": [
+          {
+            "data": {
+              "url": "https://raw.githubusercontent.com/datasets/geodata/main/geojson/border_crossings.geojson",
+              "format": {
+                "type": "json",
+                "property": "features"
+              }
+            },
+            "mark": {
+              "type": "geoshape",
+              "fill": "#c9ced6",
+              "stroke": "#111827",
+              "strokeWidth": 0.5
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "properties.PortName",
+                  "type": "nominal",
+                  "title": "Crossing"
+                },
+                {
+                  "field": "properties.State",
+                  "type": "nominal",
+                  "title": "State"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
   ]
 }
