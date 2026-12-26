@@ -47,12 +47,6 @@
       "mediatype": "application/geo+json"
     },
     {
-      "name": "cd113",
-      "path": "geojson/cd113.geojson",
-      "format": "geojson",
-      "mediatype": "application/geo+json"
-    },
-    {
       "name": "asr",
       "path": "geojson/fcc/asr.geojson",
       "format": "geojson",
@@ -103,12 +97,6 @@
     {
       "name": "zoning",
       "path": "geojson/stmarys/zoning.geojson",
-      "format": "geojson",
-      "mediatype": "application/geo+json"
-    },
-    {
-      "name": "us-states",
-      "path": "geojson/us_states.geojson",
       "format": "geojson",
       "mediatype": "application/geo+json"
     },

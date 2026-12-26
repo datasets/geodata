@@ -8,3 +8,5 @@ milbase - US military bases, Bureau of Transportation Statistics
 
 border_crossings - US border crossings, Bureau of Transportation Statistics
 
+
+Two files are too large to download from this page: the full-detail [state outlines](https://github.com/datasets/geodata/raw/main/geojson/us_states.geojson) (141 MB) and [congressional districts](https://github.com/datasets/geodata/raw/main/geojson/cd113.geojson) (106 MB). Get them from GitHub, or use the light TopoJSON versions here.
