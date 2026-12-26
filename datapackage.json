@@ -1,7 +1,7 @@
 {
   "name": "geodata",
   "title": "Public Geospatial Datasets",
-  "description": "About 20 US map files from around 2009 to 2013: state outlines, the congressional districts of the 113th Congress (2013 to 2015), military bases, land border crossings, radio masts, and local maps of Annapolis and St. Mary's County in Maryland. Kept as they were and no longer updated.",
+  "description": "About 20 US map files from around 2009 to 2013: state outlines, the congressional districts of the 113th Congress (2013 to 2015), military bases, border crossings, radio masts, and local maps of Annapolis and St. Mary's County in Maryland. Kept as they were and no longer updated.",
   "profile": "data-package",
   "licenses": [
     {
@@ -156,7 +156,7 @@
   "views": [
     {
       "name": "map",
-      "title": "One of the files here: the 171 US land border crossings",
+      "title": "One of the files here: 171 US border crossings",
       "description": "Crossings at 113 ports of entry on the Canadian and Mexican borders, from the Bureau of Transportation Statistics, with 2010 traffic figures for most of them. Point at one to see its name. The grey state outlines are from geo-boundaries-us-110m.",
       "resources": [
         "border-crossings"
